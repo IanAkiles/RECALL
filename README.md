@@ -8,6 +8,8 @@ Um gerenciador pessoal de projetos para lembrar onde você parou, registrar avan
 
 > Projeto em estágio de MVP. A capa acima é uma ilustração conceitual gerada com IA, não uma captura da interface.
 
+> **Sobre a branch `main`:** esta cópia contém a interface estática em [`index.html`](index.html), na raiz. A seção sobre a estrutura completa do Advisor descreve a versão com Netlify Functions, mas os diretórios `public/` e `netlify/functions/` não estão versionados aqui. Para experimentar os projetos, a sugestão local e os backups, abra o HTML da raiz; o Advisor remoto depende de um deploy que sirva a função `/.netlify/functions/advisor`.
+
 ## Recursos
 
 - Cadastro e edição de projetos com descrição, contexto e próximo passo.
@@ -72,7 +74,7 @@ Backups pessoais eventualmente presentes na pasta local não fazem parte da estr
 
 ### Interface local
 
-Abra `public/index.html` no navegador para explorar a interface. Para um endereço local estável, sirva a pasta `public` com um servidor HTTP de sua preferência. Mantenha o mesmo endereço ao retornar para acessar o mesmo armazenamento.
+Nesta branch, abra `index.html` no navegador para explorar a interface. Para um endereço local estável, sirva a raiz do repositório com um servidor HTTP de sua preferência. Mantenha o mesmo endereço ao retornar para acessar o mesmo armazenamento.
 
 Um servidor estático ou a abertura direta do HTML **não executa a função do Advisor**. Nesses ambientes, a análise remota pode falhar e a interface oferece uma sugestão local quando há projetos disponíveis. Para testar também a função, use um ambiente compatível com Netlify Functions.
 
